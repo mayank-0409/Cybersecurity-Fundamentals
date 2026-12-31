@@ -1,0 +1,4 @@
+What is a computer?
+A computer is an electronic devices that manipulates information, or data. It has the ability to store, retrieve and process data.
+
+Server - A servervis a computer that servers up information to other computers on a network.
