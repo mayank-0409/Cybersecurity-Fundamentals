@@ -1,0 +1,54 @@
+QUESTION 1. Open any news website, press F12 to open developer tools, choose the Network tab and reload the page. Count the requests. Click one and find its method, status code and headers.
+Request URL - https://monkeytype.com/
+Request method - GET
+Status code - 200 OK (from service worker)
+Referrer policy - strict-origin-when-cross-origin
+
+
+QUESTION 2. Right-click the page and choose View page source. Find one <a href=...> link and one <form>.
+<a href="https://www.bbc.com/news" target="_blank">
+    Visit BBC News
+</a>
+
+<form action="/submit" method="POST">
+    Name:
+    <input type="text" name="username"><br><br>
+        Email:
+        <input type="email" name="email"><br><br>
+            Password:
+        <input type="password" name="password"><br><br>
+    <input type="submit" value="Register">
+</form>
+
+
+QUESTION 3. Take the URL https://shop.example.com:443/orders/1042?sort=date#top apart into its six parts without looking at Figure 2.3
+Scheme - https://
+Sub-domain - shop.
+Domain - example.com:
+Port - 443/
+Path - orders/1042
+Query String - sort=date
+Anchor (Fragement) - #top
+
+
+QUESTION 4. Open a message in a personal email account and find the option to view the full headers (Gmail:'Show original'). Find the From address and the first Received: line.
+From address - harsimran.kaur@iisecurity.in Using Microsoft Outlook 16.0
+Received: by 2002:a05:6022:30aa:b0:11a:9513:a17a with SMTP id f42csp1552035laa; Thu, 12 Nov 2026 00:20:20 -0800 (PST)
+
+
+QUESTION 5. Read the OWASP Top 10 page (owasp.org/Top10) and write one line in simple words for each of the ten entries.
+The OWASP Top 10 is a standard awareness document for developers and web application security. It represents a broad consensusabout the most critical security risk to web applications.
+A01 - Broken Access Control 
+A02 - Security Misconfiguration
+A03 - Software Supply Chain Failures
+A04 - Cryptographic Failures
+A05 - Injection
+A06 - Insecure Design
+A07 - Authentication Failures
+A08 - Software or Data Integrity Failures
+A09 - Security Logging and Alerting Failures
+A10 - Mishandling of Exceptional Conditions
+
+
+QUESTION 6. Turn on multi-factor authentication for the main email account if it is not already on, and install a password manager.
+Yes
