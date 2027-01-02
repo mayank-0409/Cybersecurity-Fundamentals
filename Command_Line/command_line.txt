@@ -1,0 +1,112 @@
+What is a terminal?
+A terminal is a place where you communicate with your computer by typing commands instead of clicking buttons.
+
+Basic terminal commands - 
+1. cd – Change Directory
+This command helps you move from one folder to another.
+example - cd Desktop
+
+To go one folder backwards we use (..)
+example - cd ..
+
+To go directly into a nested folder:
+example - cd Desktop/Home/Mayank
+
+2. ls – List files and folders
+This command displays everything inside your current directory.
+example - ls 
+Output - Desktop Home Folder etc bin
+
+ls -l - This shows additional information, such as:
+File permissions, File size, Last modification time, Whether something is a file or directory.
+
+3. mkdir – Make Directory
+This command creates a new folder.
+example - mkdir HelloWorld
+
+4. touch – Create a file
+This command creates an empty file.
+example - touch index.html
+
+5. cp – Copy a file
+index.html
+You want to create a copy of it.
+example - cp index.html backup.html
+
+6. mv – Move or Rename a file
+This command has two uses.
+    1. Rename a file
+    example - mv index.html home.html
+    Your file is now named home.html.
+
+    2. Move a file to another folder
+    example - mv home.html MyWebsite/
+
+7. rm – Remove a file
+This command deletes a file.
+example - rm index.html
+
+8. rmdir – Remove an empty folder
+example - rmdir MyWebsite
+
+9. pwd - Show current directory
+example - pwd
+
+10. wc - wc stands for word count.
+It can count - Lines, Words, Characters or bytes.
+
+11. uniq -  Removing duplicate lines 
+Linux provides a command called uniq to remove repeated lines.
+example - uniq fruits.txt
+
+12. sort - Sorting data
+sort arranges lines alphabetically by default.
+example - sort fruits.txt
+
+13. ls -a - To view all the file with hidden files.
+example - ls -a
+
+What are pipes (|)?
+A pipe allows you to connect two or more commands together.
+example - ls | wc -l
+What happens?
+
+ls - lists the files and folders.
+The pipe | - sends that output to wc.
+wc -l - counts the lines.
+The final result is displayed as 4.
+
+
+What is curl?
+curl is a command-line tool used to communicate with URLs and servers.
+For example - curl https://example.com
+
+
+What is grep?
+grep searches for specific text inside a file or incoming text.
+example - grep "CSS" notes.txt
+
+
+What is awk?
+awk is a text-processing tool.
+It can read text, divide it into fields and perform operations on those fields.
+For example - echo "John 25 Mumbai" | awk '{ print $1 }'
+output - John
+
+
+What is a Superuser (Root)?
+In Linux, there are normally two types of users:
+1. Normal user: Can access and modify their own files but has limited permissions.
+2. Superuser (root): Has full control over the entire computer.
+
+
+What is su?
+su is used to switch from one user account to another.
+example - su username
+
+
+What is sudo?
+sudo means Superuser Do.
+It allows you to run a particular command with administrator permissions without switching your entire terminal session to root.
+example - sudo apt install tree
+
